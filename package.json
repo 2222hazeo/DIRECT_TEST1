@@ -1,0 +1,10 @@
+{
+  "name": "my-svelte5-app",
+  "type": "module",
+  "scripts": { "build": "vite build" },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "next",
+    "svelte": "next",
+    "vite": "latest"
+  }
+}
